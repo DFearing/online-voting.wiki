@@ -1,2 +1,0 @@
-# Multiple Layers of Security
-In this design, there are essentially two things protecting the anonymity of the voter. First, all sensitive data is encrypted with the government’s public key, preventing anyone without the private key from reading it. Second, nothing that is stored publicly on the blockchain can be used to identify the voter, even if the voter registration online system is compromised and the government’s private key is leaked. The private key and the offline system would both need to be compromised for an attacker to learn the identity of a voter.
